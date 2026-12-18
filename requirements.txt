@@ -1,0 +1,6 @@
+playwright
+httpx
+python-dotenv
+requests
+curl_cffi
+yt-dlp

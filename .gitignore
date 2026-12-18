@@ -1,0 +1,6 @@
+.venv/
+logs/
+backups/
+__pycache__/
+# each project is its own repository and holds its own secrets and data
+projects/

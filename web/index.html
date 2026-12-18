@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watchtower</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="places" aria-label="Places in the town"></div>
+<header id="hud">
+  <button class="logo" data-go="home"><i></i>Watchtower</button>
+  <div id="stats"></div>
+</header>
+<section id="panel" aria-live="polite"></section>
+<div id="news"></div>
+<section id="term">
+  <header><button id="termToggle">▲ Console</button><div id="tabs"></div><button id="stop" type="button">■ Stop</button></header>
+  <pre id="output">No runs yet.</pre>
+  <footer><div id="keys"></div><form id="send"><span>›</span><input id="answer" autocomplete="off" placeholder="Type an answer and press Enter"></form></footer>
+</section>
+<div id="intro" hidden><b>WATCHTOWER</b><small>click to enter</small></div>
+<div id="toast" role="status"></div>
+<script src="/world.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
